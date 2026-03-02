@@ -38,3 +38,4 @@ int main()
     return 0;
 }
 
+std::cout << "Hello MOSZE!" << std::endl;
